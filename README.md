@@ -4,7 +4,7 @@
 
 ### 🚀 Featured Project
 **Nexus Bot** — All-in-One Community Bot for [Root](https://rootapp.com)
-- Ranked **#6 on Root Top Bots** with a **5.0★** rating
+- Ranked **#5 on Root Top Bots** with a **5.0★** rating
 - Full **12-language support** (EN, TR, DE, ES, FR, PT, IT, AZ, RU, AR, JA, KO)
 - Wordle mini-game with leaderboards, CS-style skin market & cases, economy, and support tickets
 
