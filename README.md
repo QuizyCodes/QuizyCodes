@@ -12,7 +12,7 @@ Founder of **[Useful Studios](https://quizycodes.github.io/useful-studios/)**, b
 - Wordle mini-game with leaderboards, CS-style skin market & cases, economy, and support tickets
 - [Learn more](https://quizycodes.github.io/useful-studios/nexus/)
 
-**Formula One Tracker** — Free Formula 1 Race Tracker for [Root](https://rootapp.com)
+**Formula One Tracker** — Formula 1 Race Tracker for [Root](https://rootapp.com)
 - Replay races on the real circuit and follow driver positions, lap times, and tyres
 - Weather, flags, track violations, and team radio
 - Championship standings and previous races
